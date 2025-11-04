@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://dutummqoyeotj"]
+
+[node name="Goal" type="Node2D"]
